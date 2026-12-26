@@ -41,6 +41,7 @@ ICMP2/
 │   └── sender.py           # Django REST API 비동기 POST 클라이언트 (httpx)
 │
 ├── docs/                   # 프로젝트 문서 (디렉터리 구조, 기술문서)
+│   └── c4-diagrams/        # C4 다이어그램과 설명
 ├── prometheus/             # Prometheus 설정 + 알림 규칙
 ├── alertmanager/           # Alertmanager 설정
 ├── grafana/                # Grafana 대시보드 프로비저닝

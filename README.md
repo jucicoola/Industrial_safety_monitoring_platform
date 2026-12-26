@@ -71,6 +71,8 @@ DRF 3.16.0          REST API 프레임워크
 
 ![시스템 아키텍처](docs/images/system-architecture.png)
 
+단계별 구조와 데이터 흐름은 [C4 다이어그램](./docs/c4-diagrams/README.md)에서 볼 수 있습니다.
+
 ---
 
 ## 실행 매뉴얼
